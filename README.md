@@ -17,3 +17,7 @@ I build web applications, API connectors, automation pipelines, and AI/MCP tooli
 
 - Website: [forfolio.com](https://forfolio.com)
 - Telegram: [@elmre](https://t.me/elmre)
+
+---
+
+Open to web development, API integrations, and AI/MCP tooling collaborations.
